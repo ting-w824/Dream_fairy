@@ -1,0 +1,26 @@
+# Engine Generated Folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Build & Cooked Artifacts
+/Build/Windows/
+
+# Visual Studio & IDEs
+.vs/
+*.VC.db
+*.VC.opendb
+*.sln
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Unreal Big Files & PCH
+*.pch
+*.ucas
+*.utoc
+*.pak
+*.pdb
+*.exp
